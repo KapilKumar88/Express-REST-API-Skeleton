@@ -1,4 +1,4 @@
-# Express REST API Skeleton
+# Express REST API Skeleton ![Status: completed](https://img.shields.io/badge/status-completed-brightgreen)
 
 Production-ready Node.js/Express REST API boilerplate with JWT auth, refresh token rotation, email verification, and task management.
 
